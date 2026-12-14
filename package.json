@@ -30,15 +30,15 @@
     "test:docker:pressure": "MCPE_DOCKER_TESTS=1 MCPE_PRESSURE_TESTS=1 vitest run --reporter=verbose test/integration -t 'under fork pressure'"
   },
   "dependencies": {
-    "@modelcontextprotocol/client": "^2.4.0",
-    "@modelcontextprotocol/server": "^2.4.0",
+    "@modelcontextprotocol/client": "^2.5.0",
+    "@modelcontextprotocol/server": "^2.5.0",
     "semver": "^7.8.6",
     "smol-toml": "^1.9.1"
   },
   "devDependencies": {
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.8",
     "@types/semver": "^7.8.0",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
